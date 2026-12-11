@@ -1,5 +1,9 @@
 # Bộ phân tích cú pháp DCG cho tiếng Việt
 
+[![Language: Prolog](https://img.shields.io/badge/Language-Prolog-E61B23?style=for-the-badge)](https://www.swi-prolog.org/) [![SWI-Prolog 11.0.1](https://img.shields.io/badge/SWI--Prolog-11.0.1-336699?style=for-the-badge)](https://www.swi-prolog.org/) ![CFG](https://img.shields.io/badge/Grammar-CFG-7952B3?style=for-the-badge) ![DCG](https://img.shields.io/badge/Parser-DCG-00897B?style=for-the-badge)
+
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DZT711/SWI-Prolog) ![Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-0078D4?style=for-the-badge) [![Markdown](https://img.shields.io/badge/Docs-Markdown-333333?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/DZT711/SWI-Prolog/blob/main/README.md)
+
 Đồ án học phần **Ngôn ngữ học máy tính** — HK1 / 2026–2027. Văn phạm CFG được chuyển thành DCG trên SWI-Prolog, nhận danh sách token và trả về cây cú pháp dạng term Prolog. Phạm vi giới hạn trong H1–H5 và từ vựng được cung cấp.
 
 ## 1. Môi trường và cấu trúc
